@@ -41,7 +41,6 @@ gs
 git branch -d codex/nombre-del-cambio
 ```
 
-
 ---
 
 # Guía ampliada: GitHub, Azure DevOps y LazyGit
@@ -713,7 +712,7 @@ Uso diario:
 Acciones personalizadas de este repositorio:
 
 | Contexto | Tecla | Acción |
-|---|---|---|
+| --- | --- | --- |
 | Files | C | git cz mediante Commitizen. |
 | Global | F | git fetch --all --prune. |
 | localBranches | P | Push de la rama y configuración de upstream. |
@@ -953,37 +952,36 @@ eliminación específica de la sección de recuperación.
 
 Metodología:
 
-- https://trunkbaseddevelopment.com/
-- https://trunkbaseddevelopment.com/short-lived-feature-branches/
+- <https://trunkbaseddevelopment.com/>
+- <https://trunkbaseddevelopment.com/short-lived-feature-branches/>
 
 Git:
 
-- https://git-scm.com/docs/git-pull
-- https://git-scm.com/docs/git-rebase
-- https://git-scm.com/docs/git-merge
-- https://git-scm.com/docs/git-push
-- https://git-scm.com/docs/git-worktree
+- <https://git-scm.com/docs/git-pull>
+- <https://git-scm.com/docs/git-rebase>
+- <https://git-scm.com/docs/git-merge>
+- <https://git-scm.com/docs/git-push>
+- <https://git-scm.com/docs/git-worktree>
 
 GitHub:
 
-- https://cli.github.com/manual/gh_pr
-- https://cli.github.com/manual/gh_pr_create
-- https://cli.github.com/manual/gh_pr_checks
-- https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
-- https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks
+- <https://cli.github.com/manual/gh_pr>
+- <https://cli.github.com/manual/gh_pr_create>
+- <https://cli.github.com/manual/gh_pr_checks>
+- <https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches>
+- <https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks>
 
 Azure DevOps:
 
-- https://learn.microsoft.com/en-us/cli/azure/repos/pr
-- https://learn.microsoft.com/en-us/azure/devops/repos/git/complete-pull-requests
-- https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies
-- https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies-overview
-- https://learn.microsoft.com/en-us/azure/devops/repos/git/about-pull-requests
-- https://learn.microsoft.com/en-us/azure/devops/repos/git/secure-repositories-pull-requests
+- <https://learn.microsoft.com/en-us/cli/azure/repos/pr>
+- <https://learn.microsoft.com/en-us/azure/devops/repos/git/complete-pull-requests>
+- <https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies>
+- <https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies-overview>
+- <https://learn.microsoft.com/en-us/azure/devops/repos/git/about-pull-requests>
+- <https://learn.microsoft.com/en-us/azure/devops/repos/git/secure-repositories-pull-requests>
 
 Las políticas de tu organización tienen prioridad sobre estos ejemplos. Sustituye organización,
 proyecto, repositorio, pipeline, reviewers y work items por valores reales.
-
 
 ## Flujo aplicado en esta publicación
 
