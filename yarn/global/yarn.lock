@@ -2,6 +2,18 @@
 # yarn lockfile v1
 
 
+create-expo-app@^5.0.0:
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/create-expo-app/-/create-expo-app-5.0.0.tgz#2097318dfc80837f6f18fac4adba3dd6166ebc88"
+  integrity sha512-hXTDzZcSqt8lywdJMCuaBpWu8Be9Fv54EW7+2k+WokZsp0dlqi03dRIDpxWKLD0mlFnucitoatH4ne+LVdbIrg==
+  dependencies:
+    create-expo ">=5.0.1"
+
+create-expo@>=5.0.1:
+  version "5.1.9"
+  resolved "https://registry.yarnpkg.com/create-expo/-/create-expo-5.1.9.tgz#91cb2eab04ec38296c7758e1d425000c322c932d"
+  integrity sha512-Pg7UFKvpULiHy+tFa4rBlOnaPlEcGxB85LgHHXIJOkp0nK/iO04oqkjrJs1hZNnqAGIHOZi5unjsK83xkXaN5Q==
+
 create-next-app@^16.2.4:
   version "16.2.4"
   resolved "https://registry.yarnpkg.com/create-next-app/-/create-next-app-16.2.4.tgz#e3098fe5925e57f165b564cdf071bb874d213037"
