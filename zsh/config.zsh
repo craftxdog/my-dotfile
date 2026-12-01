@@ -80,6 +80,16 @@ if [[ -o interactive ]]; then
   alias azpr='az repos pr'
   alias lg='lazygit'
 
+  # Homebrew's ARM64 .NET formula is installed under libexec. Setting this
+  # explicitly lets Mason tools such as CSharpier find the SDK on macOS.
+  if command -v brew >/dev/null 2>&1; then
+    local dotnet_prefix
+    dotnet_prefix="$(brew --prefix dotnet 2>/dev/null)"
+    if [[ -d "$dotnet_prefix/libexec" ]]; then
+      export DOTNET_ROOT="$dotnet_prefix/libexec"
+    fi
+  fi
+
   # Optional syntax highlighting. It is active automatically when the
   # Homebrew package is installed, but remains optional for portability.
   local zsh_highlighting=''
