@@ -18,6 +18,7 @@ nushell/.cache/
 # Local tool state
 configstore/
 homebrew/
+swiftpm/
 
 # Backup copies of configurations
 nvim.bak*/
