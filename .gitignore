@@ -13,6 +13,7 @@ fish/fish_variables
 fish/config-local.fish
 nushell/history.txt
 nushell/.cache/
+**/.zcompdump*
 
 # Local tool state
 configstore/

@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "create-expo-app": "^5.0.0",
     "create-next-app": "^16.2.4"
   }
 }

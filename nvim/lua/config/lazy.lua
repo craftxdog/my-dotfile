@@ -30,24 +30,40 @@ require("lazy").setup({
     version = false, -- always use the latest git commit
     -- version = "*", -- try installing the latest stable version for plugins that support semver
   },
-  install = { colorscheme = { "tokyonight", "habamax" } },
+  -- Do not execute a repository's .lazy.lua automatically when opening it.
+  local_spec = false,
+  install = { colorscheme = { "solarized-osaka", "habamax" } },
   checker = {
     enabled = true, -- check for plugin updates periodically
     notify = false, -- notify on update
   }, -- automatically check for plugin updates
+  rocks = {
+    -- None of the current plugins needs LuaRocks; keep this extra installer
+    -- surface disabled and let Mason manage editor tooling instead.
+    enabled = false,
+  },
   performance = {
+    cache = { enabled = true },
     rtp = {
       -- disable some rtp plugins
       disabled_plugins = {
         "gzip",
         -- "matchit",
         -- "matchparen",
-        -- "netrwPlugin",
+        "netrwPlugin",
+        "rplugin",
         "tarPlugin",
         "tohtml",
         "tutor",
         "zipPlugin",
       },
+    },
+  },
+  ui = {
+    custom_keys = {
+      ["<localleader>d"] = function(plugin)
+        dd(plugin)
+      end,
     },
   },
 })

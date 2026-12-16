@@ -1,17 +1,24 @@
 return {
   {
-    "catppuccin/nvim",
-    name = "catppuccin",
+    "craftzdog/solarized-osaka.nvim",
+    name = "solarized-osaka",
     priority = 1000,
     opts = {
-      flavour = "mocha",
+      transparent = false,
+      terminal_colors = true,
+      styles = {
+        comments = { italic = true },
+        keywords = { italic = true },
+        sidebars = "dark",
+        floats = "dark",
+      },
     },
   },
 
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "catppuccin-nvim",
+      colorscheme = "solarized-osaka",
     },
   },
 }
