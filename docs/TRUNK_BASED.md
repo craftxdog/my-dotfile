@@ -709,15 +709,16 @@ Uso diario:
 7. Abre el PR con la acción configurada.
 8. Comprueba checks en GitHub o políticas de Azure.
 
-Acciones personalizadas de este repositorio:
+Acciones personalizadas de este repositorio. No tienen tecla directa: pulsa `?` en el contexto
+indicado y elige la acción en el menú.
 
-| Contexto | Tecla | Acción |
-| --- | --- | --- |
-| Files | C | git cz mediante Commitizen. |
-| Global | F | git fetch --all --prune. |
-| localBranches | P | Push de la rama y configuración de upstream. |
-| Global | O | Abrir el PR actual en el navegador. |
-| Global | N | Crear PR con gh pr create --fill --web. |
+| Contexto | Acción |
+| --- | --- |
+| Files | git cz mediante Commitizen. |
+| Global | git fetch --all --prune. |
+| localBranches | Push de la rama y configuración de upstream. |
+| Global | Abrir el PR actual en el navegador. |
+| Global | Crear PR con gh pr create --fill --web. |
 
 Si main avanzó, utiliza el CLI para que la estrategia quede explícita:
 
