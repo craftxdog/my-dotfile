@@ -4,7 +4,7 @@ local function check()
   assert(vim.treesitter.language.get_lang("jsonc") == "json", "JSONC parser mapping is missing")
   assert(vim.filetype.match({ filename = "mail.mjml" }) == "html", "MJML filetype is missing")
 
-  for _, lang in ipairs({ "astro", "json", "markdown", "prisma", "python", "rust", "sql", "svelte", "vue" }) do
+  for _, lang in ipairs({ "astro", "json", "markdown", "prisma", "python", "sql", "svelte", "vue" }) do
     local ok, loaded = pcall(vim.treesitter.language.add, lang)
     assert(ok and loaded, "Tree-sitter parser unavailable: " .. lang)
   end
@@ -15,7 +15,6 @@ local function check()
     "prismals",
     "pyright",
     "ruff",
-    "rust_analyzer",
     "sqruff",
     "svelte",
     "tombi",

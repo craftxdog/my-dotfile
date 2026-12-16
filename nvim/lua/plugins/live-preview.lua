@@ -2,7 +2,6 @@ return {
   {
     "brianhuster/live-preview.nvim",
     cmd = "LivePreview",
-    ft = { "html", "css", "javascript", "typescript", "javascriptreact", "typescriptreact", "markdown", "svg" },
     dependencies = { "folke/snacks.nvim" },
     keys = {
       { "<leader>lp", "<cmd>LivePreview start<cr>", desc = "Start live preview" },

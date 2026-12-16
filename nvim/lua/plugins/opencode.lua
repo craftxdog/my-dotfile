@@ -3,6 +3,7 @@ return {
     "nickjvandyke/opencode.nvim",
     -- OpenCode CLI v2 uses the current upstream integration on main.
     dependencies = { "folke/snacks.nvim" },
+    event = "VeryLazy",
 
     config = function()
       -- OpenCode v2 discovers its background service automatically.  The

@@ -121,7 +121,6 @@ return {
 
   {
     "kazhala/close-buffers.nvim",
-    event = "VeryLazy",
     keys = {
       {
         "<leader>th",

@@ -3,7 +3,6 @@ local tools = {
   "clang-format",
   "clangd",
   "codelldb",
-  "csharpier",
   "css-lsp",
   "emmet-language-server",
   "eslint-lsp",
@@ -13,9 +12,6 @@ local tools = {
   "golangci-lint",
   "hadolint",
   "html-lsp",
-  "netcoredbg",
-  "omnisharp",
-  "semgrep",
   "shellcheck",
   "tailwindcss-language-server",
   "yamlfmt",
@@ -58,7 +54,6 @@ return {
         -- host. Prevent Mason from repeatedly retrying that failed download.
         gopls = { mason = false },
         bashls = {},
-        intelephense = {},
         neocmake = {},
         pyright = {},
         ruff = {
@@ -66,7 +61,6 @@ return {
             client.server_capabilities.hoverProvider = false
           end,
         },
-        rust_analyzer = {},
         tombi = {},
         sqruff = {
           root_dir = function(bufnr, on_dir)
@@ -128,7 +122,6 @@ return {
         cpp = { "clang_format" },
         go = { "goimports", "gofumpt" },
         yaml = { "yamlfmt", stop_after_first = true },
-        cs = { "csharpier" },
         python = { "ruff_format" },
       },
       formatters = {
@@ -158,8 +151,6 @@ return {
         "graphql",
         "http",
         "java",
-        "php",
-        "rust",
         "scss",
         "sql",
       },

@@ -16,11 +16,24 @@ Neo-tree para conservar los flujos existentes.
 - `<leader>yf` y `<leader>yp`: copiar la ruta relativa o absoluta con el numero
   de linea al portapapeles.
 
+## Claude Code
+
+Requiere el CLI `claude` en el `PATH`. Los atajos vienen del extra
+`ai.claudecode` de LazyVim:
+
+- `<leader>ac`: abrir u ocultar Claude; `<leader>af`: enfocarlo.
+- `<leader>aC`: continuar la ultima conversacion; `<leader>ar`: elegir una anterior.
+- `<leader>ab`: agregar el buffer actual; `<leader>as` en modo visual: enviar la seleccion.
+- `<leader>aa` y `<leader>ad`: aceptar o rechazar los cambios propuestos.
+
+Para usar Claude en un panel de tmux, abrelo en el mismo directorio que Neovim y
+ejecuta `/ide` para conectarlo con el editor.
+
 ## Lenguajes
 
 Mason gestiona los servidores LSP. Ejecuta `:Mason` para consultar su estado y
 `:checkhealth vim.lsp` para diagnosticar conexiones. Hay soporte configurado
-para TypeScript/JavaScript, Python, Rust, Astro, Svelte, Vue, Prisma, PHP,
+para TypeScript/JavaScript, Python, Astro, Svelte, Vue, Prisma,
 Shell, C/C++, CMake, Go, YAML, JSON, TOML y otros lenguajes de los extras de
 LazyVim. MDX usa el parser Markdown y JSONC usa el parser JSON.
 Tombi proporciona el servidor de lenguaje para TOML.
