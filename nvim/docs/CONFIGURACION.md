@@ -25,6 +25,9 @@ Requiere el CLI `claude` en el `PATH`. Los atajos vienen del extra
 - `<leader>aC`: continuar la ultima conversacion; `<leader>ar`: elegir una anterior.
 - `<leader>ab`: agregar el buffer actual; `<leader>as` en modo visual: enviar la seleccion.
 - `<leader>aa` y `<leader>ad`: aceptar o rechazar los cambios propuestos.
+- `<C-q>` dentro de Claude: pasar a modo normal para moverse con `j`/`k`,
+  `<C-u>`/`<C-d>`, `gg`/`G`, `/` y copiar con `v` e `y`. `i` vuelve a escribir.
+- `<C-h>` dentro de Claude: volver al editor.
 
 Para usar Claude en un panel de tmux, abrelo en el mismo directorio que Neovim y
 ejecuta `/ide` para conectarlo con el editor.
